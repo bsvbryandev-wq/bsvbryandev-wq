@@ -1,4 +1,4 @@
-👋 Hi, I'm bryan-velasco
+👋 Hi, I'm Bryan Velasco
 Senior Software Engineer · 7+ Years of Experience
 💻 Backend & Full-Stack Engineering · 🏗️ Distributed Systems · 🧠 Applied AI
 Building reliable software. Exploring intelligent systems.
