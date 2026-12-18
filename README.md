@@ -117,9 +117,6 @@ flowchart TD
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bsvbryandev-wq&layout=compact&theme=tokyonight&hide_border=true)
 
-## 🔥 Contribution Streak
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=bsvbryandev-wq&theme=tokyonight&hide_border=true)
 
 ---
 
