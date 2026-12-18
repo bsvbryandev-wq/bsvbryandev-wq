@@ -130,3 +130,10 @@ Open to discussing backend engineering, distributed systems, artificial intellig
 ---
 
 *Engineering with purpose. Learning with curiosity. Building with care.*
+
+## 🐍 Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bsvbryandev-wq/bsvbryandev-wq/snake-animation/snake-dark.svg">
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/bsvbryandev-wq/bsvbryandev-wq/snake-animation/snake.svg">
+</picture>
