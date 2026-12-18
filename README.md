@@ -111,14 +111,7 @@ flowchart TD
 - Real-time distributed systems
 - AI-native software development
 
-## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bsvbryandev-wq&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bsvbryandev-wq&layout=compact&theme=tokyonight&hide_border=true)
-
-
----
 
 ## 🤝 Let's Connect
 
